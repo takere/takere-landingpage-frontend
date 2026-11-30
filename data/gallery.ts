@@ -36,6 +36,10 @@ export const galleryPhotos: GalleryPhoto[] = [
     pt: "Érika Cota e Douglas N. Matos no estande da Takere no Health Meeting 2026",
     en: "Érika Cota and Douglas N. Matos at the Takere booth at Health Meeting 2026",
   }),
+  photo("22-09-2026-folhetos-usados-health-meeting.webp", 1200, 1600, {
+    pt: "Folhetos da Takere distribuídos no Health Meeting 2026",
+    en: "Takere flyers handed out at Health Meeting 2026",
+  }),
   photo("10-11-2026-apresentacao-paper-medical-prescription-data-extraction.webp", 1156, 651, {
     pt: "Apresentação do paper “Medical Prescription Data Extraction Using OCR and LLM for Import into the Takere Platform” pelo aluno Cauã Thiago Duarte Miranda",
     en: "Presentation of the paper “Medical Prescription Data Extraction Using OCR and LLM for Import into the Takere Platform” by student Cauã Thiago Duarte Miranda",
