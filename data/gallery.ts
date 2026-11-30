@@ -24,6 +24,18 @@ export const galleryPhotos: GalleryPhoto[] = [
     pt: "Apresentação no Simpósio da SBRAFH por Douglas N. Matos",
     en: "Presentation at the SBRAFH Symposium by Douglas N. Matos",
   }),
+  photo("24-09-2026-health-meeting-erika-laura-nildete-vanessa.webp", 900, 1600, {
+    pt: "Encontro da clínica Naces com a Takere no Health Meeting 2026: Nildete Vargas Pozebom e Vanessa Baggioto (estomaterapeutas, da clínica Naces), com Érika Cota e Laura Ferraz dos Santos (ambas da Takere)",
+    en: "Meeting between the Naces clinic and Takere at Health Meeting 2026: Nildete Vargas Pozebom and Vanessa Baggioto (enterostomal therapists, from the Naces clinic), with Érika Cota and Laura Ferraz dos Santos (both from Takere)",
+  }),
+  photo("23-09-2026-health-meeting-erika-william.webp", 901, 1600, {
+    pt: "Érika Cota e William Niemiec no estande da Takere no Health Meeting 2026",
+    en: "Érika Cota and William Niemiec at the Takere booth at Health Meeting 2026",
+  }),
+  photo("22-09-2026-health-meeting-erika-douglas.webp", 1066, 1600, {
+    pt: "Érika Cota e Douglas N. Matos no estande da Takere no Health Meeting 2026",
+    en: "Érika Cota and Douglas N. Matos at the Takere booth at Health Meeting 2026",
+  }),
   photo("10-11-2026-apresentacao-paper-medical-prescription-data-extraction.webp", 1156, 651, {
     pt: "Apresentação do paper “Medical Prescription Data Extraction Using OCR and LLM for Import into the Takere Platform” pelo aluno Cauã Thiago Duarte Miranda",
     en: "Presentation of the paper “Medical Prescription Data Extraction Using OCR and LLM for Import into the Takere Platform” by student Cauã Thiago Duarte Miranda",
