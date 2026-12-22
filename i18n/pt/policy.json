@@ -6,6 +6,8 @@
   "topics": [
     "Quem deve utilizar nosso produto",
     "Quais dados coletamos e o que fazemos com eles;",
+    "Por quanto tempo guardamos seus dados;",
+    "Como solicitar a exclusão da sua conta e dos seus dados;",
     "Seus direitos em relação aos seus dados pessoais; e",
     "Como entrar em contato conosco."
   ],
@@ -17,20 +19,19 @@
   "s21Text": "Nós coletamos os seguintes dados pessoais que nossos usuários nos fornecem expressamente ao utilizar nosso produto:",
   "data": [
     "Nome completo;",
-    "Celular",
-    "Foto",
-    "Nome da instituição",
-    "Email",
-    "Data de nascimento",
-    "CPF",
-    "Escolaridade",
-    "Religião",
-    "Endereço",
-    "Histórico de doenças e medicamentos",
-    "Alergias",
-    "Peso",
-    "Altura",
-    "Dieta."
+    "Celular;",
+    "Foto;",
+    "Nome da instituição;",
+    "Email;",
+    "Data de nascimento;",
+    "Histórico de doenças e medicamentos;",
+    "Alergias;",
+    "Peso;",
+    "Altura;",
+    "Gênero;",
+    "Número de prontuário;",
+    "Diagnóstico;",
+    "Respostas, fotos e mensagens enviadas na plataforma."
   ],
   "when": "A coleta destes dados ocorre nos seguintes momentos:",
   "moments": [
@@ -44,11 +45,55 @@
     "Criação de planos de cuidado de forma precisa;",
     "Para entender melhor o perfil dos nossos usuários a fim de oferecer uma melhor experiência."
   ],
-  "s23": "2.3. Dados sensíveis",
-  "s23Text": "Não serão coletados dados sensíveis de nossos usuários, assim entendidos aqueles definidos nos arts. 11 e seguintes da Lei de Proteção de Dados Pessoais. Assim, não haverá coleta de dados sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural.",
+  "s22": "2.2. Dados coletados automaticamente",
+  "s22Text": "Durante o uso do aplicativo para pacientes, também coletamos automaticamente:",
+  "automaticData": [
+    "Contagem diária de passos, lida do Conexão Saúde (Health Connect) no Android ou do app Saúde no iPhone, inclusive em segundo plano, somente se você autorizar. Usamos esse dado para acompanhar a atividade física do plano de cuidado, e a autorização pode ser retirada a qualquer momento nas configurações do celular;",
+    "Dados de uso do aplicativo, como quando ele é aberto ou fechado e quais funcionalidades são acessadas, para entender o uso e melhorar o produto;",
+    "Dados técnicos e relatórios de falhas, como modelo do aparelho, versão do sistema e endereço IP, processados pelo serviço Sentry para identificar e corrigir erros;",
+    "Identificador do aparelho para notificações, processado pelo Firebase Cloud Messaging (Google) para o envio de lembretes e mensagens."
+  ],
+  "s22End": "Não coletamos a localização do aparelho.",
+  "s23": "2.3. Dados pessoais sensíveis",
+  "s23Text": "Coletamos dados de saúde, que são dados pessoais sensíveis segundo o art. 5º, II, da LGPD, por serem necessários ao acompanhamento dos pacientes. Eles incluem:",
+  "sensitiveData": [
+    "Diagnóstico, histórico de doenças e medicamentos e alergias;",
+    "Peso, altura e contagem diária de passos;",
+    "Registros de acompanhamento feitos na plataforma, como o cumprimento do plano de cuidado e as informações de saúde enviadas em respostas, fotos e mensagens."
+  ],
+  "s23End": [
+    "Usamos esses dados para criar e acompanhar planos de cuidado e, no caso de participantes de pesquisa, para a realização do estudo, conforme o Termo de Consentimento Livre e Esclarecido (TCLE). Eles não são usados para publicidade nem vendidos.",
+    "O tratamento é feito com o consentimento do titular ou com fundamento em outra hipótese prevista no art. 11 da LGPD. O consentimento pode ser retirado a qualquer momento, pelo canal indicado na seção 4.1.",
+    "Não solicitamos dados sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, vida sexual, nem dados genéticos ou biométricos."
+  ],
   "s24": "2.4. Coleta de dados não previstos expressamente",
   "s24Text": [
     "Eventualmente, outros tipos de dados não previstos expressamente nesta Política de Privacidade poderão ser coletados, desde que sejam fornecidos com o consentimento do usuário, ou, ainda, que a coleta seja permitida com fundamento em outra base legal prevista em lei.",
     "Em qualquer caso, a coleta de dados e as atividades de tratamento dela decorrentes serão informadas aos usuários."
+  ],
+  "s3": "3. Retenção de dados",
+  "s3Text": "Guardamos seus dados pessoais somente pelo tempo necessário para as finalidades descritas nesta política, de acordo com os critérios abaixo:",
+  "retention": [
+    "Dados de cadastro e de acompanhamento (como perfil, plano de cuidado, registros e mensagens): enquanto a conta existir. Se a conta for desativada, eles continuam guardados até que a exclusão seja solicitada ou até que deixem de ser necessários;",
+    "Dados de participantes de pesquisa: por, no mínimo, 5 anos após o término do estudo, conforme o Termo de Consentimento Livre e Esclarecido (TCLE), sendo descartados depois desse período. O participante pode pedir a remoção antes disso, conforme a seção 4;",
+    "Mensagens enviadas aos nossos canais de contato: pelo tempo necessário para atender à solicitação e manter o registro do atendimento."
+  ],
+  "s3End": "Encerrado o período aplicável, os dados são excluídos ou anonimizados, exceto quando a lei exigir ou permitir que sejam mantidos.",
+  "s4": "4. Exclusão da conta e dos dados",
+  "s4Text": "Você pode solicitar a exclusão da sua conta e dos seus dados pessoais a qualquer momento, sem custo e sem precisar justificar o pedido.",
+  "s41": "4.1. Como solicitar a exclusão dos dados",
+  "s41Text": "Pacientes e profissionais de saúde podem solicitar a exclusão por e-mail, mesmo que não tenham mais acesso ao aplicativo ou à plataforma:",
+  "deletionSteps": [
+    "Envie um e-mail para <email/> com o assunto “Exclusão de dados”;",
+    "Informe seu nome completo e o e-mail cadastrado no Takere;",
+    "Diga se deseja excluir a conta e todos os dados ou apenas dados específicos (e quais);",
+    "Podemos pedir uma confirmação de identidade, para proteger seus dados. Depois disso, atenderemos ao pedido nos prazos previstos na LGPD e responderemos pelo mesmo e-mail."
+  ],
+  "s42": "4.2. Como desativar a conta pelo aplicativo",
+  "s42Text": "No aplicativo para pacientes, acesse Configurações > Perfil > Excluir minha conta e confirme. Essa opção desativa a conta e bloqueia o acesso a ela, mas não apaga imediatamente os dados já registrados. Para que eles também sejam apagados, siga as instruções da seção 4.1.",
+  "s43": "4.3. O que é excluído e o que pode ser mantido",
+  "s43Text": [
+    "Ao atender ao pedido de exclusão da conta e de todos os dados, apagamos os dados de cadastro, a foto, o plano de cuidado, os registros de acompanhamento e as mensagens associados a você.",
+    "Podemos manter apenas os dados necessários para cumprir obrigação legal ou regulatória, ou para outra hipótese permitida pela LGPD, bem como dados anonimizados. No caso de participantes de pesquisa, dados que já tenham sido analisados podem não ser removidos, por limitações técnicas e científicas. Se algum dado precisar ser mantido, informaremos o motivo na resposta ao pedido."
   ]
 }

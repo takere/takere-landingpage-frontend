@@ -6,6 +6,8 @@
   "topics": [
     "Who should use our product?",
     "What data do we collect and what do we do with it?",
+    "How long we keep your data;",
+    "How to request the deletion of your account and data;",
     "Your rights regarding your personal data; and",
     "How to contact us."
   ],
@@ -17,20 +19,19 @@
   "s21Text": "We collect the following personal data that our users expressly provide to us when using our product:",
   "data": [
     "Full name;",
-    "Cell phone",
-    "Photo",
-    "Name of the institution",
-    "E-mail",
-    "Date of birth",
-    "CPF",
-    "Education",
-    "Religion",
-    "Address",
-    "Medical and medication history",
-    "Allergies",
-    "Weight",
-    "Height",
-    "Diet."
+    "Cell phone;",
+    "Photo;",
+    "Name of the institution;",
+    "E-mail;",
+    "Date of birth;",
+    "Medical and medication history;",
+    "Allergies;",
+    "Weight;",
+    "Height;",
+    "Gender;",
+    "Medical record number;",
+    "Diagnosis;",
+    "Answers, photos and messages sent on the platform."
   ],
   "when": "This data is collected at the following times:",
   "moments": [
@@ -44,11 +45,55 @@
     "Creating accurate care plans;",
     "To better understand our users' profiles in order to offer a better experience."
   ],
-  "s23": "2.3. Sensitive data",
-  "s23Text": "We will not collect sensitive data from our users, as defined in articles 11 et seq. of the Personal Data Protection Law. Therefore, we will not collect data on racial or ethnic origin, religious beliefs, political opinions, membership in a trade union or religious, philosophical or political organization, data concerning health or sex life, genetic or biometric data when linked to a natural person.",
+  "s22": "2.2. Data collected automatically",
+  "s22Text": "While the patient app is in use, we also automatically collect:",
+  "automaticData": [
+    "Daily step count, read from Health Connect on Android or the Health app on iPhone, including in the background, only if you authorize it. We use this data to follow the physical activity in the care plan, and you can withdraw the authorization at any time in your phone settings;",
+    "App usage data, such as when the app is opened or closed and which features are accessed, to understand usage and improve the product;",
+    "Technical data and crash reports, such as device model, system version and IP address, processed by the Sentry service to identify and fix errors;",
+    "Device identifier for notifications, processed by Firebase Cloud Messaging (Google) to send reminders and messages."
+  ],
+  "s22End": "We do not collect the device's location.",
+  "s23": "2.3. Sensitive personal data",
+  "s23Text": "We collect health data, which is sensitive personal data under article 5, II, of the LGPD, because it is needed to follow up patients. It includes:",
+  "sensitiveData": [
+    "Diagnosis, medical and medication history, and allergies;",
+    "Weight, height and daily step count;",
+    "Follow-up records made on the platform, such as adherence to the care plan and health information sent in answers, photos and messages."
+  ],
+  "s23End": [
+    "We use this data to create and follow up care plans and, for research participants, to carry out the study, as stated in the Informed Consent Form (TCLE). It is not used for advertising or sold.",
+    "This data is processed with the data subject's consent or on another legal basis provided for in article 11 of the LGPD. Consent can be withdrawn at any time through the channel given in section 4.1.",
+    "We do not ask for data on racial or ethnic origin, religious beliefs, political opinions, membership in a trade union or religious, philosophical or political organization, sex life, or genetic or biometric data."
+  ],
   "s24": "2.4. Collection of data not expressly foreseen",
   "s24Text": [
     "Eventually, other types of data not expressly provided for in this Privacy Policy may be collected, provided that they are provided with the user's consent, or that the collection is permitted based on another legal basis provided for by law.",
     "In any case, the data collection and resulting processing activities will be communicated to users."
+  ],
+  "s3": "3. Data retention",
+  "s3Text": "We keep your personal data only for as long as necessary for the purposes described in this policy, according to the criteria below:",
+  "retention": [
+    "Registration and follow-up data (such as profile, care plan, records and messages): for as long as the account exists. If the account is deactivated, this data is kept until its deletion is requested or until it is no longer needed;",
+    "Research participants' data: for at least 5 years after the study ends, as stated in the Informed Consent Form (TCLE), and discarded after that period. Participants may request removal earlier, as described in section 4;",
+    "Messages sent to our contact channels: for as long as necessary to handle the request and keep a record of it."
+  ],
+  "s3End": "Once the applicable period ends, the data is deleted or anonymized, except when the law requires or allows it to be kept.",
+  "s4": "4. Account and data deletion",
+  "s4Text": "You can request the deletion of your account and personal data at any time, free of charge and without giving a reason.",
+  "s41": "4.1. How to request data deletion",
+  "s41Text": "Patients and health professionals can request deletion by email, even if they no longer have access to the app or the platform:",
+  "deletionSteps": [
+    "Send an email to <email/> with the subject “Data deletion”;",
+    "Include your full name and the email address registered with Takere;",
+    "Tell us whether you want to delete your account and all data or only specific data (and which);",
+    "We may ask you to confirm your identity, to protect your data. We will then fulfill the request within the time limits set by the LGPD and reply to the same email address."
+  ],
+  "s42": "4.2. How to deactivate your account in the app",
+  "s42Text": "In the patient app, go to Settings > Profile > Remove my account and confirm. This option deactivates the account and blocks access to it, but does not immediately erase the data already recorded. To have that data erased as well, follow the instructions in section 4.1.",
+  "s43": "4.3. What is deleted and what may be kept",
+  "s43Text": [
+    "When we fulfill a request to delete the account and all data, we erase the registration data, photo, care plan, follow-up records and messages associated with you.",
+    "We may keep only the data needed to comply with a legal or regulatory obligation, or for another purpose permitted by the LGPD, as well as anonymized data. For research participants, data that has already been analyzed may not be removable, due to technical and scientific limits. If any data must be kept, we will explain why in our reply to the request."
   ]
 }

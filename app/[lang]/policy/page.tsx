@@ -1,7 +1,9 @@
 import { SeparatorRoot } from "@heroui/react/separator";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
+import { CONTACT_EMAIL } from "@/data/contact";
 import { getDictionary, type Lang } from "@/i18n";
+import { rich } from "@/i18n/rich";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/policy">) {
@@ -12,6 +14,14 @@ const h2 = "mt-10 font-display text-xl font-bold text-navy mobile:mt-7 mobile:te
 const h3 = "mt-8 font-display text-base font-semibold text-navy mobile:mt-5.5 mobile:text-u-16";
 const p = "mt-4 mobile:mt-3";
 const ul = "mt-4 list-disc space-y-1 pl-6 marker:text-green mobile:mt-3 mobile:pl-5";
+
+const ol = "mt-4 list-decimal space-y-1 pl-6 mobile:mt-3 mobile:pl-5";
+
+const emailLink = () => (
+  <a href={`mailto:${CONTACT_EMAIL}`} className="break-words underline">
+    {CONTACT_EMAIL}
+  </a>
+);
 
 const List = ({ items }: { items: readonly string[] }) => (
   <ul className={ul}>
@@ -57,11 +67,55 @@ export default async function Page({ params }: PageProps<"/[lang]/policy">) {
         <p className={p}>{t.why}</p>
         <List items={t.purposes} />
 
+        <h3 className={h3}>{t.s22}</h3>
+        <p className={p}>{t.s22Text}</p>
+        <List items={t.automaticData} />
+        <p className={p}>{t.s22End}</p>
+
         <h3 className={h3}>{t.s23}</h3>
         <p className={p}>{t.s23Text}</p>
+        <List items={t.sensitiveData} />
+        {t.s23End.map((x) => (
+          <p key={x} className={p}>
+            {x}
+          </p>
+        ))}
 
         <h3 className={h3}>{t.s24}</h3>
         {t.s24Text.map((x) => (
+          <p key={x} className={p}>
+            {x}
+          </p>
+        ))}
+
+        <SeparatorRoot className="mt-10 mobile:mt-7" />
+        <h2 id="data-retention" className={`${h2} scroll-mt-28`}>
+          {t.s3}
+        </h2>
+        <p className={p}>{t.s3Text}</p>
+        <List items={t.retention} />
+        <p className={p}>{t.s3End}</p>
+
+        <SeparatorRoot className="mt-10 mobile:mt-7" />
+        {/* The Google Play listing can link straight to #data-deletion: keep this id. */}
+        <h2 id="data-deletion" className={`${h2} scroll-mt-28`}>
+          {t.s4}
+        </h2>
+        <p className={p}>{t.s4Text}</p>
+
+        <h3 className={h3}>{t.s41}</h3>
+        <p className={p}>{t.s41Text}</p>
+        <ol className={ol}>
+          {t.deletionSteps.map((x) => (
+            <li key={x}>{rich(x, { email: emailLink })}</li>
+          ))}
+        </ol>
+
+        <h3 className={h3}>{t.s42}</h3>
+        <p className={p}>{t.s42Text}</p>
+
+        <h3 className={h3}>{t.s43}</h3>
+        {t.s43Text.map((x) => (
           <p key={x} className={p}>
             {x}
           </p>
